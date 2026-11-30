@@ -12,4 +12,10 @@
 static_assert (false, "The Harpy Project is only supported on Clang.");
 #endif // !defined(__clang__) && !defined(__GNUC__)
 
+/**
+ * @see
+ * http://gcc.gnu.org/onlinedocs/gcc/Common-Attributes.html#index-always_005finline
+ */
+#define inject __attribute__ ((always_inline)) inline
+
 #endif // !defined(HARPY_SUPPORT_LIBRARY_COMPILER_EXTENSIONS_HPP)
