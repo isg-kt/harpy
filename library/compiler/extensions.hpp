@@ -9,7 +9,7 @@
  * @brief Safeguard against non-Clang compilers.
  */
 #if !defined(__clang__) && !defined(__GNUC__)
-static_assert (false, "The Harpy Project is only supported on Clang.");
+#error "The Harpy Project is only supported on Clang."
 #endif // !defined(__clang__) && !defined(__GNUC__)
 
 /**
