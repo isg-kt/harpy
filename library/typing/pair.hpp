@@ -1,5 +1,5 @@
 /**
- * @file library/typing/numeric.hpp
+ * @file library/typing/pair.hpp
  * @brief Generic Pair type implementation.
  */
 #if !defined(HARPY_SUPPORT_LIBRARY_TYPING_PAIR_HPP)
