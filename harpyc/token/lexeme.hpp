@@ -128,6 +128,7 @@ enum class Lexeme : Typing::byte
 
   /* Specials */
   LexicalAnalysisError,
+  LookaheadBufferFull,
   EndOfFile,
 }; // enum class Lexeme
 
@@ -774,6 +775,12 @@ static constexpr
         reinterpret_cast<const Typing::byte *restrict const> (
           "Lexical Analysis Error"),
         sizeof ("Lexical Analysis Error") - 1);
+    case Lexeme::LookaheadBufferFull:
+      return Typing::Pair<const Typing::byte *restrict const,
+                          const Typing::usize> (
+        reinterpret_cast<const Typing::byte *restrict const> (
+          "Lookahead Buffer Full"),
+        sizeof ("Lookahead Buffer Full") - 1);
     case Lexeme::EndOfFile:
       return Typing::Pair<const Typing::byte *restrict const,
                           const Typing::usize> (
@@ -1289,6 +1296,12 @@ static constexpr
                           const Typing::usize> (
         reinterpret_cast<const Typing::byte *restrict const> ("@"),
         sizeof ("@") - 1);
+    case Lexeme::LookaheadBufferFull:
+      return Typing::Pair<const Typing::byte *restrict const,
+                          const Typing::usize> (
+        reinterpret_cast<const Typing::byte *restrict const> (
+          "Lookahead Buffer Full"),
+        sizeof ("Lookahead Buffer Full") - 1);
     case Lexeme::LexicalAnalysisError:
       return Typing::Pair<const Typing::byte *restrict const,
                           const Typing::usize> (
