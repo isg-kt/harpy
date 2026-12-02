@@ -1,6 +1,6 @@
 /**
  * @file library/compiler/extensions.hpp
- * @brief Aliases for the compiler extensions used in the Harpy Project.
+ * @brief Aliases for the compiler extensions.
  */
 #if !defined(HARPY_SUPPORT_LIBRARY_COMPILER_EXTENSIONS_HPP)
 #define HARPY_SUPPORT_LIBRARY_COMPILER_EXTENSIONS_HPP
