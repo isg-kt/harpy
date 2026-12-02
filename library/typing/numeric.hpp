@@ -13,6 +13,9 @@ namespace Library::Typing
 typedef unsigned long usize;
 typedef signed long isize;
 #endif // #if HarpyIsOnLP64
+
+typedef unsigned char byte;
+typedef unsigned char u1;
 } // namespace Typing
 
 #endif // !defined(HARPY_SUPPORT_LIBRARY_TYPING_NUMERIC_HPP)
