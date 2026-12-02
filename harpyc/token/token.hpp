@@ -8,10 +8,10 @@
 #include <harpyc/token/lexeme.hpp>
 #include <library/typing/numeric.hpp>
 
-namespace Typing = Library::Typing;
-
 namespace HarpyC
 {
+namespace Typing = Library::Typing;
+
 struct Token
 {
   Typing::usize offset;

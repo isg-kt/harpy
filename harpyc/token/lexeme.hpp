@@ -9,10 +9,10 @@
 #include <library/typing/numeric.hpp>
 #include <library/typing/pair.hpp>
 
-namespace Typing = Library::Typing;
-
 namespace HarpyC
 {
+namespace Typing = Library::Typing;
+
 enum class Lexeme : Typing::byte
 {
   /* Keywords */
