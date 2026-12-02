@@ -16,6 +16,8 @@ typedef signed long isize;
 
 typedef unsigned char byte;
 typedef unsigned char u1;
+
+typedef signed int i4;
 } // namespace Typing
 
 #endif // !defined(HARPY_SUPPORT_LIBRARY_TYPING_NUMERIC_HPP)
